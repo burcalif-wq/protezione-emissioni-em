@@ -7,7 +7,7 @@ Analisi pratica di come ridurre le emissioni elettromagnetiche dei dispositivi. 
 Questo progetto analizza, a livello pratico e divulgativo, come ridurre le emissioni elettromagnetiche dei dispositivi e proteggere le informazioni.  
 Si ispira ai concetti di TEMPEST (controllo delle emissioni non intenzionali), senza entrare in dettagli tecnici riservati.  
 
-**Versione 1 – Continuous improvement.**
+**Versione 2 – Continuous improvement.**
 
 ## Concetti base
 - **TEMPEST**: disciplina che studia e controlla le emissioni elettromagnetiche non intenzionali dei dispositivi che elaborano informazioni.
@@ -32,9 +32,14 @@ Si ispira ai concetti di TEMPEST (controllo delle emissioni non intenzionali), s
 5. Utilizzare cavi schermati quando disponibili.
 6. Evitare di lasciare dispositivi inutilmente connessi in wireless.
 
+## Limiti di questa versione
+- Basata esclusivamente su informazioni pubbliche e divulgative.
+- Non include misurazioni reali né dati sperimentali.
+- Le valutazioni di “livello di protezione” sono qualitative.
+
 ## Note
-- Questo progetto è a livello studente e si basa su informazioni pubbliche.
-- Versione 1 – da aggiornare in ottica di continuous improvement.
+- Progetto a livello studente.
+- Versione 2 – Continuous improvement (prossimi passi: aggiungere esempi più concreti e, in futuro, semplici analisi con Python).
 
 ## Fonti
 - Documentazione pubblica su TEMPEST / EMSEC
